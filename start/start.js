@@ -1,0 +1,6 @@
+const dotenv = require("dotenv")
+dotenv.config()
+console.log("Start prog")
+console.log(process.pid)
+console.log(process.env.APPDATA)
+console.log(process.env.PORT)
